@@ -1,1 +1,2 @@
-# mevent-mcp
+# Mevent MCP
+Experimental read-only MCP stdio server with health and reconciliation tools. Node 22+. Run `npm test`. Start mevent-api on loopback first, then configure an MCP client to execute node /absolute/path/to/mevent-mcp/src/main.mjs. Optional MEVENT_API_URL overrides the operator-selected API endpoint. No keys, wallet actions, token deployment or live chain authentication. Implements initialization, ping and tool discovery/calls using newline-delimited JSON-RPC. Interoperability with external MCP hosts has not been tested.
